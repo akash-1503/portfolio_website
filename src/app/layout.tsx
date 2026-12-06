@@ -22,7 +22,16 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: "Akash Dandale - Software Engineer",
-  description: "Senior Software Engineer Portfolio & Developer Ecosystem",
+  description: "Software Engineer and Full Stack Developer Portfolio",
+  icons: {
+    icon: [
+      {
+        url: "/icon.png",
+        type: "image/png",
+      },
+    ],
+    apple: "/apple-icon.png",
+  },
 };
 
 export default function RootLayout({
